@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "math",
-    "name": "Math"
+    "name": "Math",
+    "tagId": "8"
   },
-  "updatedAt": "2026-09-09T21:26:36.412Z",
+  "updatedAt": "2026-12-01T12:36:15.605Z",
   "problems": [
     {
       "frontendId": "189",
@@ -183,6 +184,26 @@
           "path": "1140-stone-game-ii/1140-stone-game-ii.java",
           "sha": "3bf4323a5e4a29cb12ffa864dfca5796bff50f08",
           "lastSyncedAt": "2026-08-16T09:36:21.851Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "e01ddfc9d3902d58b4abcd2371088660bc95fa64",
+          "lastSyncedAt": "2026-12-01T12:36:15.605Z"
         }
       ]
     },
