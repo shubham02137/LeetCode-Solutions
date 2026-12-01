@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "number-theory",
-    "name": "Number Theory"
+    "name": "Number Theory",
+    "tagId": "61067"
   },
-  "updatedAt": "2026-08-29T16:39:46.581Z",
+  "updatedAt": "2026-12-01T12:36:15.605Z",
   "problems": [
     {
       "frontendId": "204",
@@ -23,6 +24,26 @@
           "path": "0204-count-primes/0204-count-primes.java",
           "sha": "2b085f367e6ea244da8427593f102306adc6e3ac",
           "lastSyncedAt": "2026-08-09T17:11:31.458Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "e01ddfc9d3902d58b4abcd2371088660bc95fa64",
+          "lastSyncedAt": "2026-12-01T12:36:15.605Z"
         }
       ]
     },
