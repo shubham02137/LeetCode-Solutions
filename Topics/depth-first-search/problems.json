@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "depth-first-search",
-    "name": "Depth-First Search"
+    "name": "Depth-First Search",
+    "tagId": "21"
   },
-  "updatedAt": "2026-08-29T16:40:40.778Z",
+  "updatedAt": "2026-12-02T12:48:15.262Z",
   "problems": [
     {
       "frontendId": "199",
@@ -143,6 +144,26 @@
           "path": "0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.java",
           "sha": "a7301eda59f64f95d59f626fb31a24fb6a148d79",
           "lastSyncedAt": "2026-08-29T16:40:01.643Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "ad72f747bfb1cfc1856db5d335153c41ab314006",
+          "lastSyncedAt": "2026-12-02T12:48:15.262Z"
         }
       ]
     },
