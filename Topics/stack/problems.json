@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "stack",
-    "name": "Stack"
+    "name": "Stack",
+    "tagId": "15"
   },
-  "updatedAt": "2026-08-29T16:41:05.282Z",
+  "updatedAt": "2026-12-05T14:06:49.220Z",
   "problems": [
     {
       "frontendId": "224",
@@ -83,6 +84,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.java",
           "sha": "9df91ced970fc49946376859ea3d97723513e273",
           "lastSyncedAt": "2026-08-29T16:39:30.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3561-resulting-string-after-adjacent-removals.java",
+          "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
+          "sha": "38812b7cbae078248889eb66235ebf15dc54ce20",
+          "lastSyncedAt": "2026-12-05T14:06:49.220Z"
         }
       ]
     }
