@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "dynamic-programming",
-    "name": "Dynamic Programming"
+    "name": "Dynamic Programming",
+    "tagId": "13"
   },
-  "updatedAt": "2026-09-15T14:57:34.414Z",
+  "updatedAt": "2026-12-07T10:51:31.779Z",
   "problems": [
     {
       "frontendId": "188",
@@ -203,6 +204,26 @@
           "path": "1872-stone-game-viii/1872-stone-game-viii.java",
           "sha": "56b334eeec09e77aa0bb2e407d83ed29ff584aa5",
           "lastSyncedAt": "2026-08-29T16:38:53.666Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "problemName": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "folderPath": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/",
+      "readmePath": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
+          "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
+          "sha": "56f93c9aff1adefde51631463b9c534f09cdd1b0",
+          "lastSyncedAt": "2026-12-07T10:51:31.779Z"
         }
       ]
     },
