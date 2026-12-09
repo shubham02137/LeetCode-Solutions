@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T12:48:15.262Z",
+  "updatedAt": "2026-12-09T05:45:57.623Z",
   "problems": [
     {
       "frontendId": "188",
@@ -484,6 +484,26 @@
           "path": "2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.java",
           "sha": "923746be452eae97cb1dbc61af554420d706d504",
           "lastSyncedAt": "2026-08-16T09:34:50.220Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "353908de7e47e774bb4253808bf6976e65e1b7b1",
+          "lastSyncedAt": "2026-12-09T05:45:57.623Z"
         }
       ]
     },
