@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "string-matching",
-    "name": "String Matching"
+    "name": "String Matching",
+    "tagId": "61052"
   },
-  "updatedAt": "2026-08-16T09:34:08.831Z",
+  "updatedAt": "2026-12-09T05:45:57.623Z",
   "problems": [
     {
       "frontendId": "214",
@@ -23,6 +24,26 @@
           "path": "0214-shortest-palindrome/0214-shortest-palindrome.java",
           "sha": "9286204ff98ec9fd0a44ae3a0a4995e9ed1f2ba2",
           "lastSyncedAt": "2026-08-16T09:34:08.831Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "353908de7e47e774bb4253808bf6976e65e1b7b1",
+          "lastSyncedAt": "2026-12-09T05:45:57.623Z"
         }
       ]
     }
